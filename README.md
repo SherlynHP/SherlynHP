@@ -13,8 +13,8 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
---> <h1 align="center">Hi 👋, I'm Sherlyn Hernandez-Ponce</h1>
-<h3 align="center">I am a 17yr old learning to code for fun. </h3>
+--> <h1 align="center">Hi 👋, I'm shrimp</h1>
+<h3 align="center">I am learning to code for fun. </h3>
 <h3 align="center">I love capybaras and sharks. </h3>
 
 - 🌱 I’m currently learning **Javascript,css,html**
